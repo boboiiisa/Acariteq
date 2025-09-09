@@ -1,0 +1,52 @@
+# Robots.txt for Acaritea - Дигитален Маркетинг България
+# https://acaritea.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Priority pages for crawling
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /portfolio
+Allow: /contact
+Allow: /faq
+
+# Block admin and private areas
+Disallow: /crm
+Disallow: /admin
+Disallow: /login
+Disallow: /api/
+Disallow: /private/
+
+# Allow all search engines to access sitemap
+Sitemap: https://acaritea.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Specific instructions for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Yandex
+Allow: /
+Crawl-delay: 2
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Homepage - Highest Priority -->
+  <url>
+    <loc>https://acaritea.com/</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/" />
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WdUUckZ19jI/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Владимир Атанасов - Медийна грамотност и технологични опасности</video:title>
+      <video:description>Владимир Атанасов, основател на Acaritea, разказва за медийната грамотност и технологичните опасности</video:description>
+      <video:content_loc>https://www.youtube.com/watch?v=WdUUckZ19jI</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/WdUUckZ19jI</video:player_loc>
+      <video:duration>600</video:duration>
+      <video:publication_date>2024-01-01</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:tag>медийна грамотност</video:tag>
+      <video:tag>технологични опасности</video:tag>
+      <video:tag>дигитален маркетинг</video:tag>
+      <video:tag>владимир атанасов</video:tag>
+    </video:video>
+  </url>
+
+  <!-- About Page -->
+  <url>
+    <loc>https://acaritea.com/about</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/about" />
+  </url>
+
+  <!-- Services Page -->
+  <url>
+    <loc>https://acaritea.com/services</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/services" />
+  </url>
+
+  <!-- Portfolio Page -->
+  <url>
+    <loc>https://acaritea.com/portfolio</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/portfolio" />
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://acaritea.com/contact</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/contact" />
+  </url>
+
+  <!-- FAQ Page -->
+  <url>
+    <loc>https://acaritea.com/faq</loc>
+    <lastmod>2025-01-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://acaritea.com/faq" />
+  </url>
+
+</urlset>
